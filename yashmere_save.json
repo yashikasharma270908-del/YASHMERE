@@ -1,0 +1,995 @@
+{
+    "money": 23735,
+    "happiness": 77,
+    "day": 2,
+    "hour": 11.181599999999388,
+    "buildings": [
+        {
+            "x": 1,
+            "y": 1,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 1"
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 2"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "type": "SCHOOL",
+            "level": 1,
+            "name": "School 3"
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 4"
+        },
+        {
+            "x": 1,
+            "y": 7,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 5"
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 6"
+        },
+        {
+            "x": 1,
+            "y": 16,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 7"
+        },
+        {
+            "x": 1,
+            "y": 17,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 8"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "type": "SCHOOL",
+            "level": 1,
+            "name": "School 9"
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 10"
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 11"
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 12"
+        },
+        {
+            "x": 2,
+            "y": 9,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 13"
+        },
+        {
+            "x": 2,
+            "y": 11,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 14"
+        },
+        {
+            "x": 2,
+            "y": 12,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 15"
+        },
+        {
+            "x": 2,
+            "y": 17,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 16"
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 17"
+        },
+        {
+            "x": 3,
+            "y": 14,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 18"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 19"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 20"
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 21"
+        },
+        {
+            "x": 4,
+            "y": 11,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 22"
+        },
+        {
+            "x": 4,
+            "y": 12,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 23"
+        },
+        {
+            "x": 4,
+            "y": 13,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 24"
+        },
+        {
+            "x": 4,
+            "y": 14,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 25"
+        },
+        {
+            "x": 4,
+            "y": 16,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 26"
+        },
+        {
+            "x": 4,
+            "y": 17,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 27"
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 28"
+        },
+        {
+            "x": 7,
+            "y": 2,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 29"
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 30"
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 31"
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 32"
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 33"
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 34"
+        },
+        {
+            "x": 7,
+            "y": 14,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 35"
+        },
+        {
+            "x": 7,
+            "y": 16,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 36"
+        },
+        {
+            "x": 7,
+            "y": 17,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 37"
+        },
+        {
+            "x": 8,
+            "y": 1,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 38"
+        },
+        {
+            "x": 8,
+            "y": 2,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 39"
+        },
+        {
+            "x": 8,
+            "y": 3,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 40"
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 41"
+        },
+        {
+            "x": 8,
+            "y": 7,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 42"
+        },
+        {
+            "x": 8,
+            "y": 8,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 43"
+        },
+        {
+            "x": 8,
+            "y": 11,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 44"
+        },
+        {
+            "x": 8,
+            "y": 12,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 45"
+        },
+        {
+            "x": 8,
+            "y": 14,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 46"
+        },
+        {
+            "x": 9,
+            "y": 3,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 47"
+        },
+        {
+            "x": 9,
+            "y": 6,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 48"
+        },
+        {
+            "x": 9,
+            "y": 7,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 49"
+        },
+        {
+            "x": 9,
+            "y": 9,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 50"
+        },
+        {
+            "x": 9,
+            "y": 11,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 51"
+        },
+        {
+            "x": 9,
+            "y": 12,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 52"
+        },
+        {
+            "x": 9,
+            "y": 14,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 53"
+        },
+        {
+            "x": 9,
+            "y": 16,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 54"
+        },
+        {
+            "x": 11,
+            "y": 2,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 55"
+        },
+        {
+            "x": 11,
+            "y": 3,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 56"
+        },
+        {
+            "x": 11,
+            "y": 4,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 57"
+        },
+        {
+            "x": 11,
+            "y": 6,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 58"
+        },
+        {
+            "x": 11,
+            "y": 12,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 59"
+        },
+        {
+            "x": 11,
+            "y": 13,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 60"
+        },
+        {
+            "x": 11,
+            "y": 16,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 61"
+        },
+        {
+            "x": 11,
+            "y": 17,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 62"
+        },
+        {
+            "x": 12,
+            "y": 2,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 63"
+        },
+        {
+            "x": 12,
+            "y": 9,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 64"
+        },
+        {
+            "x": 12,
+            "y": 11,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 65"
+        },
+        {
+            "x": 12,
+            "y": 12,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 66"
+        },
+        {
+            "x": 12,
+            "y": 13,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 67"
+        },
+        {
+            "x": 12,
+            "y": 17,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 68"
+        },
+        {
+            "x": 13,
+            "y": 3,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 69"
+        },
+        {
+            "x": 13,
+            "y": 7,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 70"
+        },
+        {
+            "x": 13,
+            "y": 8,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 71"
+        },
+        {
+            "x": 13,
+            "y": 13,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 72"
+        },
+        {
+            "x": 13,
+            "y": 14,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 73"
+        },
+        {
+            "x": 14,
+            "y": 2,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 74"
+        },
+        {
+            "x": 14,
+            "y": 3,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 75"
+        },
+        {
+            "x": 14,
+            "y": 7,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 76"
+        },
+        {
+            "x": 14,
+            "y": 14,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 78"
+        },
+        {
+            "x": 14,
+            "y": 17,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 79"
+        },
+        {
+            "x": 16,
+            "y": 1,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 80"
+        },
+        {
+            "x": 16,
+            "y": 3,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 81"
+        },
+        {
+            "x": 16,
+            "y": 6,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 82"
+        },
+        {
+            "x": 16,
+            "y": 7,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 83"
+        },
+        {
+            "x": 16,
+            "y": 8,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 84"
+        },
+        {
+            "x": 16,
+            "y": 9,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 85"
+        },
+        {
+            "x": 16,
+            "y": 14,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 86"
+        },
+        {
+            "x": 16,
+            "y": 16,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 87"
+        },
+        {
+            "x": 17,
+            "y": 2,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 88"
+        },
+        {
+            "x": 17,
+            "y": 3,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 89"
+        },
+        {
+            "x": 17,
+            "y": 12,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 90"
+        },
+        {
+            "x": 17,
+            "y": 14,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 91"
+        },
+        {
+            "x": 18,
+            "y": 1,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 92"
+        },
+        {
+            "x": 18,
+            "y": 3,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 93"
+        },
+        {
+            "x": 18,
+            "y": 4,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 94"
+        },
+        {
+            "x": 18,
+            "y": 6,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 95"
+        },
+        {
+            "x": 18,
+            "y": 7,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 96"
+        },
+        {
+            "x": 18,
+            "y": 9,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 97"
+        },
+        {
+            "x": 18,
+            "y": 12,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 98"
+        },
+        {
+            "x": 18,
+            "y": 13,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 99"
+        },
+        {
+            "x": 18,
+            "y": 16,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 100"
+        },
+        {
+            "x": 19,
+            "y": 2,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 101"
+        },
+        {
+            "x": 19,
+            "y": 4,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 102"
+        },
+        {
+            "x": 19,
+            "y": 6,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 103"
+        },
+        {
+            "x": 19,
+            "y": 7,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 104"
+        },
+        {
+            "x": 19,
+            "y": 8,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 105"
+        },
+        {
+            "x": 19,
+            "y": 11,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 106"
+        },
+        {
+            "x": 19,
+            "y": 12,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 107"
+        },
+        {
+            "x": 19,
+            "y": 13,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 108"
+        },
+        {
+            "x": 19,
+            "y": 17,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 109"
+        },
+        {
+            "x": 21,
+            "y": 1,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 110"
+        },
+        {
+            "x": 21,
+            "y": 2,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 111"
+        },
+        {
+            "x": 21,
+            "y": 3,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 112"
+        },
+        {
+            "x": 21,
+            "y": 4,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 113"
+        },
+        {
+            "x": 21,
+            "y": 6,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 114"
+        },
+        {
+            "x": 21,
+            "y": 7,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 115"
+        },
+        {
+            "x": 21,
+            "y": 8,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 116"
+        },
+        {
+            "x": 22,
+            "y": 1,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 117"
+        },
+        {
+            "x": 22,
+            "y": 2,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 118"
+        },
+        {
+            "x": 22,
+            "y": 3,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 119"
+        },
+        {
+            "x": 22,
+            "y": 4,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 120"
+        },
+        {
+            "x": 22,
+            "y": 6,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 121"
+        },
+        {
+            "x": 22,
+            "y": 8,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 122"
+        },
+        {
+            "x": 22,
+            "y": 9,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 123"
+        },
+        {
+            "x": 23,
+            "y": 2,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 124"
+        },
+        {
+            "x": 23,
+            "y": 3,
+            "type": "FACTORY",
+            "level": 1,
+            "name": "Factory 125"
+        },
+        {
+            "x": 23,
+            "y": 6,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 126"
+        },
+        {
+            "x": 22,
+            "y": 14,
+            "type": "HOSPITAL",
+            "level": 1,
+            "name": "Hospital 127"
+        },
+        {
+            "x": 9,
+            "y": 2,
+            "type": "SCHOOL",
+            "level": 1,
+            "name": "School 128"
+        },
+        {
+            "x": 12,
+            "y": 8,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 129"
+        },
+        {
+            "x": 12,
+            "y": 6,
+            "type": "HOME",
+            "level": 1,
+            "name": "Home 130"
+        },
+        {
+            "x": 12,
+            "y": 7,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 131"
+        },
+        {
+            "x": 11,
+            "y": 8,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 132"
+        },
+        {
+            "x": 13,
+            "y": 9,
+            "type": "SHOP",
+            "level": 1,
+            "name": "Shop 133"
+        },
+        {
+            "x": 14,
+            "y": 8,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 134"
+        },
+        {
+            "x": 13,
+            "y": 6,
+            "type": "PARK",
+            "level": 1,
+            "name": "Park 135"
+        },
+        {
+            "x": 21,
+            "y": 12,
+            "type": "SCHOOL",
+            "level": 1,
+            "name": "School 136"
+        },
+        {
+            "x": 22,
+            "y": 12,
+            "type": "SCHOOL",
+            "level": 1,
+            "name": "School 137"
+        },
+        {
+            "x": 22,
+            "y": 11,
+            "type": "HOSPITAL",
+            "level": 1,
+            "name": "Hospital 138"
+        },
+        {
+            "x": 16,
+            "y": 11,
+            "type": "HOSPITAL",
+            "level": 1,
+            "name": "Hospital 139"
+        },
+        {
+            "x": 17,
+            "y": 13,
+            "type": "HOSPITAL",
+            "level": 1,
+            "name": "Hospital 140"
+        },
+        {
+            "x": 7,
+            "y": 13,
+            "type": "HOSPITAL",
+            "level": 1,
+            "name": "Hospital 141"
+        },
+        {
+            "x": 3,
+            "y": 12,
+            "type": "OFFICE",
+            "level": 1,
+            "name": "Office 142"
+        }
+    ]
+}
